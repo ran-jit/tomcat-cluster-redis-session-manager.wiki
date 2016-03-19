@@ -7,6 +7,5 @@ It supports Redis cluster and single node based on the tomcat/RedisDataCache.pro
 Going forward, we no need to enable sticky session (JSESSIONID) in Load balancer.
 
 ### Supports:
-* Apache Tomcat-7
-
-### Downloads
+* Apache Tomcat 7
+* Apache Tomcat 8
