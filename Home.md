@@ -12,4 +12,4 @@ Going forward, we no need to enable sticky session (JSESSIONID) in Load balancer
 
 ### Downloads:
 * [Apache Tomcat 7](https://github.com/ran-jit/TomcatClusterRedisSessionManager/releases/tag/1.0)
-* Apache Tomcat 8
+* [Apache Tomcat 8](https://github.com/ran-jit/TomcatClusterRedisSessionManager/releases/tag/1.1)
