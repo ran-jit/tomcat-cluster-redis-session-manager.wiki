@@ -8,9 +8,9 @@ It supports, single and multi-node redis cluster based on the RedisDataCache.pro
 
 Going forward, we no need to enable sticky session (JSESSIONID) in Load balancer.
 
-![Tomcat Cluster :: Redis Session Manager](https://github.com/ran-jit/tomcat-cluster-redis-session-manager/blob/master/resources/Tomcat%20Clustering%20-%20Redis%20Session%20Manager.jpg)
+![Tomcat Cluster :: Redis Session Manager](https://github.com/ran-jit/tomcat-cluster-redis-session-manager/blob/master/src/main/resources/Tomcat-Clustering-Redis-Session-Manager.jpg)
 
-![Session objects in Redis](https://github.com/ran-jit/tomcat-cluster-redis-session-manager/blob/master/resources/Session%20objects%20in%20Redis.jpg)
+![Session objects in Redis](https://github.com/ran-jit/tomcat-cluster-redis-session-manager/blob/master/src/main/resources/Session-objects-in-Redis.jpg)
 
 ### [Downloads](https://github.com/ran-jit/tomcat-cluster-redis-session-manager/wiki/Downloads)
 * 1.1.1
