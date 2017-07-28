@@ -12,7 +12,11 @@ Going forward, we no need to enable sticky session (JSESSIONID) in Load balancer
 
 ![Session objects in Redis](https://github.com/ran-jit/tomcat-cluster-redis-session-manager/blob/master/src/main/resources/Session-objects-in-Redis.jpg)
 
-### Downloads
+### Supports:
+* Apache Tomcat 7
+* Apache Tomcat 8
+
+### Downloads:
 * 2.x
      * [**2.0**](https://github.com/ran-jit/tomcat-cluster-redis-session-manager/releases/tag/1.1.1)
 * 1.x
