@@ -15,7 +15,7 @@ Going forward, we no need to enable sticky session (JSESSIONID) in Load balancer
 ### Supports:
 * Apache Tomcat 7
 * Apache Tomcat 8
-* Apache Tomcat 9 (working on it..)
+* Apache Tomcat 9
 
 ### Downloads:
 * 2.x
