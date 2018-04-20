@@ -19,6 +19,7 @@ Going forward, we no need to enable sticky session (JSESSIONID) in Load balancer
 
 ### Downloads:
 * 2.x
+     * [**2.0.3**](https://github.com/ran-jit/tomcat-cluster-redis-session-manager/releases/tag/2.0.3)
      * [**2.0.2**](https://github.com/ran-jit/tomcat-cluster-redis-session-manager/releases/tag/2.0.2)
      * [**2.0.1**](https://github.com/ran-jit/tomcat-cluster-redis-session-manager/releases/tag/2.0.1)
      * [**2.0**](https://github.com/ran-jit/tomcat-cluster-redis-session-manager/releases/tag/2.0)
