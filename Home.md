@@ -13,18 +13,20 @@ Going forward, we no need to enable sticky session (JSESSIONID) in Load balancer
 ![Session objects in Redis](https://github.com/ran-jit/tomcat-cluster-redis-session-manager/blob/master/src/main/resources/Session-objects-in-Redis.jpg)
 
 ### Supports:
-* Apache Tomcat 7
-* Apache Tomcat 8
-* Apache Tomcat 9
+- Apache Tomcat 7
+- Apache Tomcat 8
+- Apache Tomcat 9
 
 ### Downloads:
-* 2.x
-     * [**2.0.4**](https://github.com/ran-jit/tomcat-cluster-redis-session-manager/releases/tag/2.0.4)
-     * [**2.0.3**](https://github.com/ran-jit/tomcat-cluster-redis-session-manager/releases/tag/2.0.3)
-     * [**2.0.2**](https://github.com/ran-jit/tomcat-cluster-redis-session-manager/releases/tag/2.0.2)
-     * [**2.0.1**](https://github.com/ran-jit/tomcat-cluster-redis-session-manager/releases/tag/2.0.1)
-     * [**2.0**](https://github.com/ran-jit/tomcat-cluster-redis-session-manager/releases/tag/2.0)
-* 1.x
-     * [**1.1.1**](https://github.com/ran-jit/tomcat-cluster-redis-session-manager/releases/tag/1.1.1)
-     * [**1.1**](https://github.com/ran-jit/tomcat-cluster-redis-session-manager/releases/tag/1.1)
-     * [**1.0**](https://github.com/ran-jit/tomcat-cluster-redis-session-manager/releases/tag/1.0)
+- 3.x
+     - [**3.0**](https://github.com/ran-jit/tomcat-cluster-redis-session-manager/releases/tag/3.0)
+- 2.x
+     - [**2.0.4**](https://github.com/ran-jit/tomcat-cluster-redis-session-manager/releases/tag/2.0.4)
+     - [**2.0.3**](https://github.com/ran-jit/tomcat-cluster-redis-session-manager/releases/tag/2.0.3)
+     - [**2.0.2**](https://github.com/ran-jit/tomcat-cluster-redis-session-manager/releases/tag/2.0.2)
+     - [**2.0.1**](https://github.com/ran-jit/tomcat-cluster-redis-session-manager/releases/tag/2.0.1)
+     - [**2.0**](https://github.com/ran-jit/tomcat-cluster-redis-session-manager/releases/tag/2.0)
+- 1.x
+     - [**1.1.1**](https://github.com/ran-jit/tomcat-cluster-redis-session-manager/releases/tag/1.1.1)
+     - [**1.1**](https://github.com/ran-jit/tomcat-cluster-redis-session-manager/releases/tag/1.1)
+     - [**1.0**](https://github.com/ran-jit/tomcat-cluster-redis-session-manager/releases/tag/1.0)
