@@ -5,6 +5,7 @@
 
 ### Downloads:
 - 3.x
+     - [**3.0.1**](https://github.com/ran-jit/tomcat-cluster-redis-session-manager/releases/tag/3.0.1)
      - [**3.0**](https://github.com/ran-jit/tomcat-cluster-redis-session-manager/releases/tag/3.0)
 - 2.x
      - [**2.0.4**](https://github.com/ran-jit/tomcat-cluster-redis-session-manager/releases/tag/2.0.4)
