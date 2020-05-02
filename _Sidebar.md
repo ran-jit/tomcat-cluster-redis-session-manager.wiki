@@ -5,6 +5,8 @@
 
 ### Downloads: [![Total Downloads](https://get-badge.herokuapp.com/ran-jit/tomcat-cluster-redis-session-manager/total)](https://github.com/ran-jit/tomcat-cluster-redis-session-manager/wiki)
 - 3.x
+     - [**3.0.5.1**](https://github.com/ran-jit/tomcat-cluster-redis-session-manager/releases/tag/3.0.5.1)
+     - [**3.0.5**](https://github.com/ran-jit/tomcat-cluster-redis-session-manager/releases/tag/3.0.5)
      - [**3.0.4**](https://github.com/ran-jit/tomcat-cluster-redis-session-manager/releases/tag/3.0.4)
      - [**3.0.3**](https://github.com/ran-jit/tomcat-cluster-redis-session-manager/releases/tag/3.0.3)
      - [**3.0.2**](https://github.com/ran-jit/tomcat-cluster-redis-session-manager/releases/tag/3.0.2)
