@@ -18,5 +18,6 @@ Going forward, we no need to enable sticky sessions (JSESSIONID) in Load Balance
 - Apache Tomcat 7
 - Apache Tomcat 8
 - Apache Tomcat 9
+- Apache Tomcat 10
 
 ### Downloads: [![Total Downloads](https://get-badge.herokuapp.com/ran-jit/tomcat-cluster-redis-session-manager/total)](https://github.com/ran-jit/tomcat-cluster-redis-session-manager/wiki)
